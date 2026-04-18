@@ -1,0 +1,42 @@
+MANAS JOSHI
+860-869-5112| manasj9507@gmail.com | LinkedIn | GitHub | Portfolio 
+
+SUMMARY
+Data Analytics professional with 3+ years of experience using SQL, Python, and BI tools to analyze business growth, marketing performance, and revenue drivers. Experienced in experimentation, hypothesis testing, and translating complex data into actionable business recommendations.
+
+PROFESSIONAL EXPERIENCE 
+Genpact (Client GE Aerospace) | Sr. Pricing Analyst (Marketing & Revenue Analytics)			         Feb 2025 – Present 
+Marketing Science, Demand Modeling & Revenue Optimization
+•	Modeled the incremental impact of pricing, promotions, and seasonality on demand using a Hierarchical Bayesian regression model supporting marketing spend optimization and laying the groundwork for Marketing Mix Modeling (MMM) and campaign budget planning. 
+•	Evaluated multi-touch attribution and driver-level contribution to revenue by decomposing the impact of promotions, demand, pricing, and customer behavior, enabling more accurate campaign performance measurement and investment decisions.
+•	Designed and analyzed A/B testing frameworks and quasi-experiments to measure the causal impact of marketing and pricing strategies, improving ROI measurement accuracy and enabling optimized campaign and budget allocation decisions.
+•	Enabled approval of a $10B commercial aviation deal by building a SQL-based pricing simulation and forecasting model that evaluated price sensitivity, risk scenarios, and margin trade-offs, guiding data-driven pricing decisions.
+•	Reduced manual pricing analysis by 40% by developing a GenAI-powered contract analytics pipeline using Python (NLP, regex) to extract and structure key pricing attributes from unstructured documents, automating calculation of revenue, cost and profit drivers for reporting.
+•	Improved pricing strategy effectiveness by 15% by building an ML linear regression price elasticity model to quantify the impact of pricing on demand, revenue and cost drivers, enabling data-driven contract and portfolio pricing decisions. 
+
+NorthEast Electrical (NED) | Pricing Data Analyst II							        May 2024 – Feb 2025
+Pricing Strategy, Data Engineering & Profitability Analytics
+•	Optimized campaign budget allocation strategies by analyzing channel-level performance, demand drivers, and pricing interactions, enabling more efficient marketing spend distribution and improved return on ad spend (ROAS) by 10%.
+•	Built price and cross Elasticity Model covering 10,000+ SKUs using predictive modeling and statistical forecasting to support promotional and campaign pricing decisions, resulting in a 30% boost in profit-driven decisions across B2B and B2C channels. 
+•	Developed Power BI dashboards to analyze SKU-level pricing and category performance KPIs including Revenue per Order, Gross Margin %, Discount Impact, Inventory Turnover, Order Cycle Time, and Cost-to-Serve, improving visibility into profitability and operational efficiency.
+•	Collaborated cross-functionally with Sales, Finance, Merchandising, and Marketing teams to support execution of pricing strategies, manage price record, executing pricing changes and promotional strategies, ensuring data integrity and maximizing profitable growth.	
+
+General Electric (GE) | Pricing Data Analyst Intern                                                                                                            Jun 2023 – Dec 2023
+Promotional Analytics, Competitive Pricing & Market Insights
+•	Engineered YoY competitor summary analysis using Tableau to make data-driven decisions on promotional strategies, facilitated a comprehensive comparison of our promotional efforts against competitors, leading to a 30% increase in promotional effectiveness.
+•	Utilized intricate SQL queries with multiple joins to integrate 15 tables, yielding in-depth SKU insights. Transformed these insights into tailored demand and forecasting strategies, fueling dynamic pricing implementation and an impressive 18% surge in overall profitability.
+
+TATA Consultancy Services | Data Analyst                                                                                                                          Jun 2021 - Jul 2022 
+  Business Intelligence, KPI Reporting & Performance Analytics
+•	Improved business performance by 20% by developing and maintaining Power BI and T-SQL reports and dashboards tracking key performance indicators (KPIs) such as Scalability, Speedup, and Memory-usage supporting leadership in strategic planning and timely execution.
+•	Achieved 95% prediction accuracy by benchmarking and selecting the best-performing model across Linear Regression, Decision Trees, SVM, and ensemble methods, improving model reliability and delivering analytical insights that informed strategic decision-making. 
+
+EDUCATION 
+Master of Science in Business Analytics and Project Management | University of Connecticut | GPA: 3.8/4	           May 2024	
+Bachelor of Technology in Information Technology | SGSITS | GPA: 3.3/4 				                           July 2021
+
+SKILLS AND CERTIFICATIONS 
+Marketing Analytics: Supervised/Unsupervised Machine Learning, Clustering, Regression, Classification, Time Series Forecasting, Feature Engineering, Statistical Explanatory models, Bayesian Models, Multi-Objective Optimization, Media Mix Modeling, Causal Inference 
+Programming Languages: SQL (Redshift, Snowflake), Python (Pandas, NumPy, Matplotlib), SAS, R, BigQuery, Snowflake
+Tools: Tableau, Power BI, Excel (Pivot Tables, Power Query, Advanced Formulas), PowerPoint, SSMS, DBeaver, AWS, Git, GCP, Jira, Visio
+Certifications: Advanced- SQL (HackerRank), ML Fundamentals (Alteryx), Data Science for Retail and Commerce (LinkedIn Learning)
